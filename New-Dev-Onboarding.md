@@ -43,3 +43,49 @@ This repo primarily uses the following tech stack:
   - [Yapf](https://opensource.google/projects/yapf) (I have already added this in the `requirements.txt`, which you should have it upon installing the dependencies).
 - Use [Pylint](https://www.pylint.org/) to conduct static analysis for your code (I have already added this in the `requirements.txt`, which you should have it upon installing the dependencies).
 
+# Environments
+We use the following environments for this repo:
+- local: Your local env for active development and testing.
+  - Use [Docker](https://docs.docker.com/desktop/) and [minikube](https://kubernetes.io/docs/tutorials/hello-minikube/) for the local environment
+- test: A compact but complete environment with all the service dependencies for integration tests
+  - Hosted at `incrudibles-testing.db.pdl.cmu.edu`
+- staging: A production-ish environment for beat feature demonstration, user acceptance testing and load testing
+  - Hosted at `incrudibles-staging.db.pdl.cmu.edu`
+- production: The live environment of the testing infra, for real uses
+  - *Server not yet ready
+
+# Git
+## Branches and Environments
+- feature branch: use [JIRA board](https://incrudibles.atlassian.net/) **story** number and name as the branch name. For example, for the story [GEN-82](https://incrudibles.atlassian.net/browse/GEN-82) about the Django web api service, the feature branch name should be like [GEN-82-boilerplate-django](https://github.com/cmu-db/noisepage-test/tree/GEN-82-boilerplate-django) 
+  - local env
+- test branch: `test`
+  - testing env
+- staging branch: `staging`
+  - staging env
+- master branch: `master`
+  - production env
+
+## Checkout Rule
+In principle, for the sake of the stability, a new feature branch should be checkout from the `master` branch only. However, in the same sprint where different stories may depend one another, a feature branch can be checked out from `staging` branch as well. Though such behaviour is discouraged and unsafe.
+
+## Merging Rule
+- Upon the completion of the development and basic unit testing of a story
+  - You should submit a pull request from the feature branch to the `test` branch and assign a reviewer for code review.
+  - After the code review is approved, the merge action will trigger Jenkins build for static analysis and unit tests
+  - After the Jenkins build is passed, the pull request is completed
+- After thorough integration tests
+  - You should submit a pull request from the `test` branch to the `staging` branch
+  - Similar PR process as above
+- After validation from Andy
+  - The release manager of the week (round-robin) should submit a pull request from the `staging` branch to the `master` branch
+  - Similar PR process as above
+  - Update the release version by git tags
+
+## Tagging and Versions
+We use the following format for the versions:
+> v\<MAJOR\>.\<MINOR\>.\<PATCH\>
+
+Where
+- Major version represents a major change or upgrade of the testing infra (e.g. change of the API)
+- Minor version represents a sprint release
+- Patch represents hotfixes
