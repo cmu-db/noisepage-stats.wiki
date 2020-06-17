@@ -3,6 +3,7 @@ Create Table
 CREATE TABLE test (
     index NOT NULL UNIQUE,
     branch TEXT,
+    query_mode TEXT,
     build_id TEXT,
     git_commit_id TEXT,
     time TIMESTAMPTZ,
