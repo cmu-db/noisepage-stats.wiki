@@ -9,9 +9,8 @@ CREATE TABLE test (
     git_commit_id TEXT,
     time TIMESTAMPTZ,
     benchmark_type TEXT,
-    result JSONB, # Currently we only have one result needed to be stored.
-        # throughput
-    weight JSONB, # This is the weight of transactions. Different benchmark type have different weights. But their sum should be 100.
+    result JSONB,
+    weight JSONB, 
     scalefactor NUMERIC,
     terminals NUMERIC
 );
