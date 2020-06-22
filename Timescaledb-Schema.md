@@ -1,9 +1,10 @@
 ## Create Table
 ### Example
 ```
-CREATE TABLE test (
-    index NOT NULL UNIQUE,
+CREATE TABLE test_table (
+    id SERIAL,
     time TIMESTAMPTZ,
+    db_version TEXT,
     branch TEXT,
     query_mode TEXT,
     build_id TEXT,
@@ -18,6 +19,7 @@ CREATE TABLE test (
 ### Explanation
 - index: Auto-generated index. Start from 1.
 - time: Start time of the performance testing.
+- db_version: The version of NoisePage.
 - branch: The branch name of the tested pull request.
 - query_mode: The query mode when running the run_junit.py. Possible values are extended/simple.
 - build_id: The build ID in Jenkins.
@@ -49,9 +51,9 @@ CREATE TABLE test (
 ### Example
 ```
 INSERT INTO test (
-    time, branch, query_mode, build_id, git_commit_id, benchmark_type, scalefactor, terminals, weight, result
+    time, db_version, branch, query_mode, build_id, git_commit_id, benchmark_type, scalefactor, terminals, weight, result
 ) VALUES (
-    'to_timestamp(123456789), 'master', 'extended', '35', '4ed4617', 'smallbank', 1.0, 4, 
+    'to_timestamp(123456789), '9.5', 'master', 'extended', '35', '4ed4617', 'smallbank', 1.0, 4, 
     '{"Amalgamate": 15, "Balance": 15, "DepositChecking": 15, "SendPayment": 25, "TransactSavings": 15, "WriteCheck": 15}',
     '{"throughput": "20.36"}'
 );
