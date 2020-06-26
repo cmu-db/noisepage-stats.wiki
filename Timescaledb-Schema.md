@@ -4,6 +4,7 @@
 CREATE TABLE test_table (
     id SERIAL,
     time TIMESTAMPTZ,
+    duration NUMERIC,
     db_version TEXT,
     branch TEXT,
     query_mode TEXT,
@@ -19,6 +20,7 @@ CREATE TABLE test_table (
 ### Explanation
 - index: Auto-generated index. Start from 1.
 - time: Start time of the performance testing.
+- duration: The number of seconds the test was run for.
 - db_version: The version of NoisePage.
 - branch: The branch name of the tested pull request.
 - query_mode: The query mode when running the run_junit.py. Possible values are extended/simple.
@@ -51,9 +53,9 @@ CREATE TABLE test_table (
 ### Example
 ```
 INSERT INTO test (
-    time, db_version, branch, query_mode, build_id, git_commit_id, benchmark_type, scalefactor, terminals, weight, result
+    time, duration, db_version, branch, query_mode, build_id, git_commit_id, benchmark_type, scalefactor, terminals, weight, result
 ) VALUES (
-    'to_timestamp(123456789), '9.5', 'master', 'extended', '35', '4ed4617', 'smallbank', 1.0, 4, 
+    'to_timestamp(123456789), 200, '9.5', 'master', 'extended', '35', '4ed4617', 'smallbank', 1.0, 4, 
     '{"Amalgamate": 15, "Balance": 15, "DepositChecking": 15, "SendPayment": 25, "TransactSavings": 15, "WriteCheck": 15}',
     '{"throughput": "20.36"}'
 );
