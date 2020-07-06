@@ -29,4 +29,5 @@ This pipeline is responsible for downloading and deploying the containers from D
   - rolling update to the Grafana container
   - start the Grafana Kubernetes service if not running
   - upload the dashboards from the Grafana directory
+
 the deployments pipeline gets kicked off on any commit to the `master` or `staging` environments. It will also get run after the noisepage-test-performance-storage-service finishes a build on the test branch.
