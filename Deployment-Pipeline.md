@@ -3,7 +3,7 @@ All the Noise page pipelines can be found [here](http://jenkins.db.cs.cmu.edu:80
 The ones pertaining to the testing infrastructure are all prefixed with `noisepage-test`
 
 ## Pipelines
-### [noisepage-test-master-builder](http://jenkins.db.cs.cmu.edu:8080/job/noisepage-test-master-builder/){:target="_blank"}
+### [noisepage-test-master-builder](http://jenkins.db.cs.cmu.edu:8080/job/noisepage-test-master-builder/)
 The pipeline gets triggered on any commit a branch that is not `staging` or `master`. It simply checks out the code to figure out which subdirectories the changes are in. Based on the subdirectories that are changed it will trigger a downstream build and wait for that to finish.
 
 ### [noisepage-test-grafana](http://jenkins.db.cs.cmu.edu:8080/job/noisepage-test-grafana/)
