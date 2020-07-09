@@ -32,6 +32,7 @@ This pipeline is responsible for downloading and deploying the containers from D
 
 The deployments pipeline gets kicked off on any commit to the `master` or `staging` environments. It will also get run after the `noisepage-test-performance-storage-service` finishes a build on the test branch. Each branch corresponds to a deployment environment as follows:
 | branch | environment |
+|------------ | ------------ |
 |test | testing|
 |staging | staging|
 |master | production|
