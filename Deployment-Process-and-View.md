@@ -1,2 +1,2 @@
-Deployment Flow
-![Deployment Flow (testing env)](https://drive.google.com/file/d/1fNVVPZtcOLgeibOsB5xGMCukr_51sWgV/view?usp=sharing)
+## Deployment Process
+![Deployment View-Deploy Flow - testing](https://user-images.githubusercontent.com/7576730/88220688-4c130480-cc31-11ea-9efd-fd6698e5ccf0.png)
