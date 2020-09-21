@@ -1,8 +1,8 @@
 ### Table of Contents
-- [oltpbench_results table](#oltpbench-results-table)
+- [oltpbench_results table](#oltpbench_results-table)
   * [Columns](#columns)
   * [Sample Data](#sample-data)
-- [microbenchmark_results table](#microbenchmark-results-table)
+- [microbenchmark_results table](#microbenchmark_results-table)
   * [Columns](#columns-1)
 
 # oltpbench_results table
