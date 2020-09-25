@@ -66,5 +66,5 @@
 | terminals              | smallint                 | NOT NULL, >= 0     | The number of client threads that will issue requests to the DBMS.                                      |
 | wal_device             | character varying(30)    | NOT NULL           | The device that the write-ahead log is written to. HDD/Ram disk/SATA SSD/NVMe SSD/None.                 |
 | max_connection_threads | smallint                 | NOT NULL, >= 0     | The maximum number of concurrent threads that are allowed.                                              
-|
+
 | metrics                | jsonb                    | NOT NULL           | Microbenchmark performance metrics.                                                                          | 
