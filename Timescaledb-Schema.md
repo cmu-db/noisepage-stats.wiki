@@ -62,10 +62,8 @@
 | db_version             | character varying(255)   | NOT NULL           | The version of NoisePage.                                                                               |
 | environment            | jsonb                    | NOT NULL           | Information about the test environment that the OLTPBench tests were run on.                            |
 | microbenchmark_suite   | character varying(255)   | NOT NULL           | The name of the test suite that the microbenchmark test belongs to.                              |
-| microbenchmark_name    | character varying(255)   | NOT NULL           | The name of the microbenchmark test.                              
-|
-| benchmark_threads      | smallint                 | NOT NULL, >= 0     | The number of threads to use for multi-threaded benchmarks.
-|
+| microbenchmark_name    | character varying(255)   | NOT NULL           | The name of the microbenchmark test.                               |
+| benchmark_threads      | smallint                 | NOT NULL, >= 0     | The number of threads to use for multi-threaded benchmarks.        |
 | min_runtime.           | smallint                 | NOT NULL, >= 0     | The minimum time the benchmarks could be run for (seconds).                                      |
 | wal_device             | character varying(30)    | NOT NULL           | The device that the write-ahead log is written to. HDD/Ram disk/SATA SSD/NVMe SSD/None.                 |
 | max_connection_threads | smallint                 | NOT NULL, >= 0     | The maximum number of concurrent threads that are allowed.                                      |
