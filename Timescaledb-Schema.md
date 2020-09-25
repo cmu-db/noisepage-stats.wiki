@@ -14,7 +14,7 @@
 | time                   | timestamp with time zone | NOT NULL           | Start time of the performance testing.                                                                  |
 | query_mode             | character varying(30)    | NOT NULL           | The query mode when running the run_junit.py. Possible values are extended/simple.                      |
 | jenkins_job_id         | character varying(15)    | NOT NULL           | The job id of the current job in Jenkins.                                                               |
-| git_branch_id          | character varying(255)   | NOT NULL           | The branch name where the nightly job runs.                                                             |
+| git_branch.            | character varying(255)   | NOT NULL           | The branch name where the nightly job runs.                                                             |
 | git_commit_id          | character varying(40)    | NOT NULL           | The commit id of the Git commit that the performance tests were run on.                                 |
 | db_version             | character varying(255)   | NOT NULL           | The version of NoisePage.                                                                               |
 | environment            | jsonb                    | NOT NULL           | Information about the test environment that the OLTPBench tests were run on.                            |
