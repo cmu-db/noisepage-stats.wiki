@@ -4,6 +4,10 @@
   * [Sample Data](#sample-data)
 - [microbenchmark_results table](#microbenchmark_results-table)
   * [Columns](#columns-1)
+  * [Sample Data](#sample-data-1)
+- [binary_metrics_results table](#binary_metrics_results-table)
+  * [Columns](#columns-2)
+  * [Sample Data](#sample-data-2)
 
 # oltpbench_results table
 
@@ -55,9 +59,8 @@
 |------------------------|--------------------------|--------------------|---------------------------------------------------------------------------------------------------------|
 | id                     | integer                  | SERIAL PRIMARY KEY | Auto-generated index. Start from 1.                                                                     |
 | time                   | timestamp with time zone | NOT NULL           | Start time of the performance testing.                                                                  |
-| query_mode             | character varying(30)    | NOT NULL           | The query mode when running the run_junit.py. Possible values are extended/simple.                      |
 | jenkins_job_id         | character varying(15)    | NOT NULL           | The job id of the current job in Jenkins.                                                               |
-| git_branch.            | character varying(255)   | NOT NULL           | The branch name where the nightly job runs.                                                             |
+| git_branch             | character varying(255)   | NOT NULL           | The branch name where the nightly job runs.                                                             |
 | git_commit_id          | character varying(40)    | NOT NULL           | The commit id of the Git commit that the performance tests were run on.                                 |
 | db_version             | character varying(255)   | NOT NULL           | The version of NoisePage.                                                                               |
 | environment            | jsonb                    | NOT NULL           | Information about the test environment that the OLTPBench tests were run on.                            |
@@ -67,3 +70,46 @@
 | min_runtime            | smallint                 | NOT NULL, >= 0     | The minimum time the benchmarks could be run for (seconds).                                      |
 | wal_device             | character varying(30)    | NOT NULL           | The device that the write-ahead log is written to. HDD/Ram disk/SATA SSD/NVMe SSD/None.                 |
 | metrics                | jsonb                    | NOT NULL           | Microbenchmark performance metrics.                                                                          | 
+
+## Sample Data
+| Column name     | Sample Data                                                                                                                                                                                                        |
+|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| id              | 1                                                                                                                                                                                                                  |
+| time            | 2020-07-29 21:54:36.176+00                                                                                                                                                                                         |
+| jenkins_job_id  | 9                                                                                                                                                                                                                  |
+| git_branch_id   | master                                                                                                                                                                                                             |
+| git_commit_id   | 7fbb936e861cf1a926de9aea70dcde89ac8aefae                                                                                                                                                                           |
+| db_version      | 1.0.0                                                                                                                                                                                                              |
+| environment     | {     "cpu_number": "24",     "cpu_socket": "true",     "os_version": "Ubuntu 20.04 focal" }                                                                                                                       |
+| benchmark_suite | BwTreeBenchmark                                                                                                                                                                                                    |
+| benchmark_name  | RandomInsertSequentialRead                                                                                                                                                                                         |
+| threads         | 4                                                                                                                                                                                                                  |
+| min_runtime     | 10                                                                                                                                                                                                                 |
+| wal_device      | Ram disk                                                                                                                                                                                                           |
+| metrics         | {     "status": "PASS",     "tolerance": 50,     "iterations": 3,     "throughput": "6440532.417346500000000",     "ref_throughput": "5545147.865463149000000",     "stdev_throughput": "385121.845389707400000" } |
+
+# binary_metrics_results table
+
+## Columns
+| Column name            | Data Type                | Constrains         | Description                                                                                             |
+|------------------------|--------------------------|--------------------|---------------------------------------------------------------------------------------------------------|
+| id                     | integer                  | SERIAL PRIMARY KEY | Auto-generated index. Start from 1.                                                                     |
+| time                   | timestamp with time zone | NOT NULL           | The time the binary metrics were collected.                                                                  |
+| jenkins_job_id         | character varying(15)    | NOT NULL           | The job id of the current job in Jenkins.                                                               |
+| git_branch             | character varying(255)   | NOT NULL           | The branch name where the nightly job runs.                                                             |
+| git_commit_id          | character varying(40)    | NOT NULL           | The commit id of the Git commit that the binary metrics tests were gathered from.                          |
+| db_version             | character varying(255)   | NOT NULL           | The version of NoisePage.                                                                               |
+| environment            | jsonb                    | NOT NULL           | Information about the test environment that the OLTPBench tests were run on.                            |
+| metrics                | jsonb                    | NOT NULL           | Binary metrics that were collected.                                                                          | 
+
+## Sample Data
+| Column name    | Sample Data                                                                                  |
+|----------------|----------------------------------------------------------------------------------------------|
+| id             | 1                                                                                            |
+| time           | 2020-07-29 21:54:36.176+00                                                                   |
+| jenkins_job_id | 9                                                                                            |
+| git_branch_id  | master                                                                                       |
+| git_commit_id  | 7fbb936e861cf1a926de9aea70dcde89ac8aefae                                                     |
+| db_version     | 1.0.0                                                                                        |
+| environment    | {     "cpu_number": "24",     "cpu_socket": "true",     "os_version": "Ubuntu 20.04 focal" } |
+| metrics        | {     "binary_size_kb": 1234.342,     "compile_time_sec": 130.0020, }                        |
