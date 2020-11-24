@@ -1,10 +1,10 @@
 # [Overview](https://github.com/cmu-db/noisepage-test/wiki/Overview)
 
 # Codebase
-- [Deployments](https://github.com/cmu-db/noisepage-stats/wiki/deployments)
-- [Grafana](https://github.com/cmu-db/noisepage-stats/wiki/grafana)
-- [Performance-storage-service](https://github.com/cmu-db/noisepage-stats/wiki/performance-storage-service)
-- [Timescaledb](https://github.com/cmu-db/noisepage-stats/wiki/timescaledb)
+- [Deployments](https://github.com/cmu-db/noisepage-stats/wiki/Deployments)
+- [Grafana](https://github.com/cmu-db/noisepage-stats/wiki/Grafana)
+- [Performance-storage-service](https://github.com/cmu-db/noisepage-stats/wiki/Performance-storage-service)
+- [Timescaledb](https://github.com/cmu-db/noisepage-stats/wiki/Timescaledb)
 
 # Manual Processes
 - [Servers and SSH](https://github.com/cmu-db/noisepage-stats/wiki/Servers-and-SSH)
