@@ -1,1 +1,0 @@
- http://jenkins.db.cs.cmu.edu:8080/job/testing-team/
