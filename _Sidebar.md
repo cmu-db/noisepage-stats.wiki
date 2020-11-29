@@ -23,3 +23,5 @@
 
 # Design Documents
 - [Timescaledb Schema](https://github.com/cmu-db/noisepage-test/wiki/Timescaledb-Schema)
+
+# Q&A
