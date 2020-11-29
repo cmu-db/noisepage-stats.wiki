@@ -4,11 +4,10 @@
 - [Performance-storage-service](https://github.com/cmu-db/noisepage-stats/wiki/Performance-storage-service)
 - [Timescaledb](https://github.com/cmu-db/noisepage-stats/wiki/Timescaledb)
 
-# Debug Info
-- [Servers and SSH](https://github.com/cmu-db/noisepage-stats/wiki/Servers-and-SSH)
+# Mannual Processes
 - [Configure Jenkins](https://github.com/cmu-db/noisepage-stats/wiki/Configure-Jenkins)
 - [Configure Kubernetes](https://github.com/cmu-db/noisepage-stats/wiki/Configure-Kubernetes)
-- [Logs](https://github.com/cmu-db/noisepage-stats/wiki/Logs)
+- [Debug Info](https://github.com/cmu-db/noisepage-stats/wiki/Debug-Info)
 
 # Dev Process
 - [New Dev Onboarding](https://github.com/cmu-db/noisepage-test/wiki/New-Dev-Onboarding)
