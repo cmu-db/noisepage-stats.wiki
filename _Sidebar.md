@@ -1,5 +1,3 @@
-# [Overview](https://github.com/cmu-db/noisepage-test/wiki/Overview)
-
 # Codebase
 - [Deployments](https://github.com/cmu-db/noisepage-stats/wiki/Deployments)
 - [Grafana](https://github.com/cmu-db/noisepage-stats/wiki/Grafana)
