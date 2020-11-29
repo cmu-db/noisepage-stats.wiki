@@ -5,7 +5,6 @@
 - [Timescaledb](https://github.com/cmu-db/noisepage-stats/wiki/Timescaledb)
 
 # Mannual Processes
-- [Configure Jenkins](https://github.com/cmu-db/noisepage-stats/wiki/Configure-Jenkins)
 - [Configure Kubernetes](https://github.com/cmu-db/noisepage-stats/wiki/Configure-Kubernetes)
 - [Debug Info](https://github.com/cmu-db/noisepage-stats/wiki/Debug-Info)
 
