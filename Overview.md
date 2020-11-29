@@ -11,3 +11,5 @@ This repo includes the testing infrastructure for the [NoisePage](https://github
   - 2 DB instances for differential testing (NoisePage VS. PostgreSQL)
   - A wrapper scripts for all the above tasks
   - A PostgreSQL DB for the differential testing results
+
+# FAQ
