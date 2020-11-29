@@ -4,7 +4,7 @@
 - [Performance-storage-service](https://github.com/cmu-db/noisepage-stats/wiki/Performance-storage-service)
 - [Timescaledb](https://github.com/cmu-db/noisepage-stats/wiki/Timescaledb)
 
-# Manual Processes
+# Debug Info
 - [Servers and SSH](https://github.com/cmu-db/noisepage-stats/wiki/Servers-and-SSH)
 - [Configure Jenkins](https://github.com/cmu-db/noisepage-stats/wiki/Configure-Jenkins)
 - [Configure Kubernetes](https://github.com/cmu-db/noisepage-stats/wiki/Configure-Kubernetes)
