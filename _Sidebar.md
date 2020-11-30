@@ -7,7 +7,6 @@
 # Dev Process
 - [New Dev Onboarding](https://github.com/cmu-db/noisepage-test/wiki/New-Dev-Onboarding)
 - [Deployment Pipelines](https://github.com/cmu-db/noisepage-test/wiki/Deployment-Pipelines)
-- [Deployment Process and Views](https://github.com/cmu-db/noisepage-test/wiki/Deployment-Process-and-View)
 - [Credentials](https://github.com/cmu-db/noisepage-stats/wiki/Credentials)
 
 # Debug Process
@@ -17,3 +16,4 @@
 
 # Design Documents
 - [Timescaledb Schema](https://github.com/cmu-db/noisepage-test/wiki/Timescaledb-Schema)
+- [Infrastructure Architecture](https://github.com/cmu-db/noisepage-stats/wiki/Infrastructure-Architecture)
