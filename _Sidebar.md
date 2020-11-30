@@ -17,3 +17,4 @@
 # Design Documents
 - [Timescaledb Schema](https://github.com/cmu-db/noisepage-test/wiki/Timescaledb-Schema)
 - [Infrastructure Architecture](https://github.com/cmu-db/noisepage-stats/wiki/Infrastructure-Architecture)
+- [Feature Architecture](https://github.com/cmu-db/noisepage-stats/wiki/Feature-Architecture)
