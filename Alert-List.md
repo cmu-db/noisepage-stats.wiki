@@ -1,7 +1,8 @@
 # Uptime: 
 ## stats.noise.page
-Reason: 
-How to debug :
+* Reason: 
+
+* How to debug :
 
 ## Performance Storage Service Availability alert
 ## Database
