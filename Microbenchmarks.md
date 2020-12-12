@@ -15,6 +15,7 @@ The microbenchmark tests are designed to capture the performance of different co
 
 # Runtime View
 [![](https://github.com/cmu-db/noisepage-stats/blob/master/docs/microbenchmark_allocation_view.png)](https://github.com/cmu-db/noisepage-stats/blob/master/docs/microbenchmark_allocation_view.png)
+
 The Jenkins pipeline executes the microbenchmarks script which runs all the Google microbenchmarks. After the microbenchmarks have completed the script sends the results to the performance storage service via a RESTful API call. The performance storage service validates the payload, converts it into a format suitable for storage, and stores it in the time-series database. Grafana queries the database in order to display visualizations of the results.
 
 # Module View
