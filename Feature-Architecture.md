@@ -8,7 +8,7 @@ This section focuses on the design of the different NoisePage testing features a
 
 # Runtime Overview
 This depicts the different runtime components and how they interact.
-![](https://github.com/cmu-db/noisepage-stats/blob/master/docs/full_feature_allocation_view.png)
+[![](https://github.com/cmu-db/noisepage-stats/blob/master/docs/full_feature_allocation_view.png)](https://github.com/cmu-db/noisepage-stats/blob/master/docs/full_feature_allocation_view.png)
 
 ## Jenkins 
 There are two different pipelines in Jenkins, the nightly pipeline and the Terrier(CI) pipeline. 
