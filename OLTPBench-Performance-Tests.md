@@ -14,6 +14,7 @@ The OLTPBench tests are designed to test the performance of the system. The test
 
 # Runtime View
 ![](https://github.com/cmu-db/noisepage-stats/blob/master/docs/oltpbench_allocation_view.png)
+
 The Jenkins pipeline executes the OLTPBench python script which runs a number of OLTPBench tests and the result of each test is sent to the performance storage service via a RESTful API call. The performance storage service validates the payload, converts it into a format suitable for storage, and stores it in the time-series database. Grafana queries the database in order to display visualizations of the results.
 
 # Module View
