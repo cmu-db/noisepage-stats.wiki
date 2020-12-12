@@ -5,7 +5,7 @@
 - [microbenchmark_results table](#microbenchmark_results-table)
   * [Columns](#columns-1)
   * [Sample Data](#sample-data-1)
-- [binary_metrics_results table](#binary_metrics_results-table)
+- [artifact_stats_results table](#artifact_stats_results-table)
   * [Columns](#columns-2)
   * [Sample Data](#sample-data-2)
 
@@ -88,19 +88,19 @@
 | wal_device      | Ram disk                                                                                                                                                                                                           |
 | metrics         | {     "status": "PASS",     "tolerance": 50,     "iterations": 3,     "throughput": "6440532.417346500000000",     "ref_throughput": "5545147.865463149000000",     "stdev_throughput": "385121.845389707400000" } |
 
-# binary_metrics_results table
+# artifact_stats_results table
 
 ## Columns
 | Column name            | Data Type                | Constrains         | Description                                                                                             |
 |------------------------|--------------------------|--------------------|---------------------------------------------------------------------------------------------------------|
 | id                     | integer                  | SERIAL PRIMARY KEY | Auto-generated index. Start from 1.                                                                     |
-| time                   | timestamp with time zone | NOT NULL           | The time the binary metrics were collected.                                                                  |
+| time                   | timestamp with time zone | NOT NULL           | The time the artifact stats were collected.                                                                  |
 | jenkins_job_id         | character varying(15)    | NOT NULL           | The job id of the current job in Jenkins.                                                               |
 | git_branch             | character varying(255)   | NOT NULL           | The branch name where the nightly job runs.                                                             |
-| git_commit_id          | character varying(40)    | NOT NULL           | The commit id of the Git commit that the binary metrics tests were gathered from.                          |
+| git_commit_id          | character varying(40)    | NOT NULL           | The commit id of the Git commit that the artifact stats were gathered from.                          |
 | db_version             | character varying(255)   | NOT NULL           | The version of NoisePage.                                                                               |
 | environment            | jsonb                    | NOT NULL           | Information about the test environment that the OLTPBench tests were run on.                            |
-| metrics                | jsonb                    | NOT NULL           | Binary metrics that were collected.                                                                          | 
+| metrics                | jsonb                    | NOT NULL           | Artifact stats that were collected.                                                                          | 
 
 ## Sample Data
 | Column name    | Sample Data                                                                                  |
