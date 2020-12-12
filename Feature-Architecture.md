@@ -12,9 +12,9 @@ This depicts the different runtime components and how they interact.
 
 ## Jenkins 
 There are two different pipelines in Jenkins, the nightly pipeline and the Terrier(CI) pipeline. 
-### Nightly Pipeline
+#### Nightly Pipeline
 The nightly pipeline is responsible for gathering metrics on the production-ready system. It executes several stages and sends the results for each stage to the performance storage service. 
-### CI Pipeline
+#### CI Pipeline
 The CI pipeline has several stages that test whether the code is safe to merge into the master branch. It runs unit tests, E2E tests, and performance tests. The performance test results are sent to the performance storage service to allow comparisons between PR branch performance and master branch performance. 
 
 ## Performance Storage Service
@@ -28,7 +28,7 @@ Grafana queries the database and displays visualization dashboards of the result
 
 ## Github
 The performance storage service interacts with Github through the Github API and through an events hook via a Github bot. 
-### Github API
+#### Github API
 The performance storage service creates pull request check runs (statuses) via the Github REST API. 
-### Github Bot
+#### Github Bot
 The Github bot also called a Github app is a configuration stored on Github. It dictates where events are sent and which events to subscribe to. These events include when a PR is opened, closed, or when the CI posts a status for a PR.
