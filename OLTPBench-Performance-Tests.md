@@ -18,4 +18,4 @@ The Jenkins pipeline executes the OLTPBench python script which runs a number of
 
 # Module View
 The following is a chart show the code dependencies in the performance storage service, relating to the OLTPBench tests.
-![](https://github.com/cmu-db/noisepage-stats/blob/master/docs/oltpbench_module_view.png)
+[![](https://github.com/cmu-db/noisepage-stats/blob/master/docs/oltpbench_module_view.png)](https://github.com/cmu-db/noisepage-stats/blob/master/docs/oltpbench_module_view.png)
