@@ -20,6 +20,10 @@ The CI pipeline has several stages that test whether the code is safe to merge i
 ## Performance Storage Service
 The performance storage service validates and parses the data. It then stores the data in TimescaleDB.
 
+### Performance Storage Service Module View
+This is the complete module dependency diagram for the performance storage service. For easier to read diagrams see the module views in each feature's architecture page.
+[![](https://github.com/cmu-db/noisepage-stats/blob/master/docs/pss_full_module_view.png)](https://github.com/cmu-db/noisepage-stats/blob/master/docs/pss_full_module_view.png)
+
 ## Timescale Database
 This is the main datastore for test results and metrics.
 
