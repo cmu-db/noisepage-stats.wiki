@@ -1,5 +1,5 @@
 # Overview
-
+SQLancer is a tool that runs metamorphic tests against database management systems. We were not able to finish the work relating to SQLancer. This document explains what has been done and what our vision was. The goal was to improve the ability to find correctness issues in the NoisePage system. 
 
 # Technologies
 - SQLancer Test Script (Not Started)
@@ -13,7 +13,7 @@
     - TimescaleDB
 
 # Current State
-Currently, [Jeff](https://github.com/dniu16) is working to get SQLancer to work with NoisePage. Once this is complete the plan is to submit a PR to their repository to add the support for NoisePage. Then to work to understand the types of faults that are exposed by running SQLancer. 
+Currently, [Jeff](https://github.com/dniu16) is working to get SQLancer to work with NoisePage. Once this is complete the plan is to submit a PR to the SQLancer repository to add the NoisePage configuration files. Then to work to understand the types of faults that are exposed by running SQLancer. 
 
 # Runtime View (Future State)
 [![](https://github.com/cmu-db/noisepage-stats/blob/master/docs/sqlancer_allocation_view.png)](https://github.com/cmu-db/noisepage-stats/blob/master/docs/sqlancer_allocation_view.png)
