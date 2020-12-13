@@ -25,7 +25,7 @@ When a developer resolves a SQLancer generated issue the GitHub bot tells the pe
 When a developer marks an issue created by the python service as "won't resolve" the GitHub bot makes an API call to tell the performance storage service to update the database. It records that the issue won't be resolved and the reason provided by the developer. This information is helpful to improve the rule engine and eventually the ML model.
 
 # Schema
-** TBD **. Currently, no schema for storing faults has been designed. The idea would be to capture the information from SQLancer along with important contextual information that could be helpful in debugging the fault. Additionally, we would want to capture the priority that our system assigned the fault along with any feedback from the developers confirming the priority or contradicting the priority. We would also want to capture which Github issues the fault is associated with and whether the fault was resolved or not.
+**TBD**. Currently, no schema for storing faults has been designed. The idea would be to capture the information from SQLancer along with important contextual information that could be helpful in debugging the fault. Additionally, we would want to capture the priority that our system assigned the fault along with any feedback from the developers confirming the priority or contradicting the priority. We would also want to capture which Github issues the fault is associated with and whether the fault was resolved or not.
 
 # Design Decisions
 ## Top X Faults
