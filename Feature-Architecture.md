@@ -3,7 +3,7 @@ This section focuses on the design of the different NoisePage testing features a
 - [Microbenchmarks](https://github.com/cmu-db/noisepage-stats/wiki/Microbenchmarks)
 - [Artifact Stats](https://github.com/cmu-db/noisepage-stats/wiki/Artifact-Stats)
 - [Performance Cop](https://github.com/cmu-db/noisepage-stats/wiki/Performance-Cop)
-- [SQLancer](https://github.com/cmu-db/noisepage-stats/wiki/SQLancer)
+- [SQLancer (incomplete)](https://github.com/cmu-db/noisepage-stats/wiki/SQLancer-(incomplete))
 
 
 # Runtime Overview
