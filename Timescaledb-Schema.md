@@ -123,5 +123,5 @@ For the microbenchmarks, we made similar design decisions relating to flexibilit
 | environment    | {     "cpu_number": "24",     "cpu_socket": "true",     "os_version": "Ubuntu 20.04 focal" } |
 | metrics        | {     "binary_size_kb": 1234.342,     "compile_time_sec": 130.0020, }                        |
 
-## Design Decision
+## Design Decisions
 The artifact stats do not have "test parameters" like the other metrics that we are gathering. Therefore, we only needed a metrics field that indiscriminately captures whichever key-value pair that the developer sends to it. Due to the restrictions on Grafana, the value should be a numeric value and the developer should indicate the units in the key name.
