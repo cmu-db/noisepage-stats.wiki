@@ -2,12 +2,15 @@
 - [oltpbench_results table](#oltpbench_results-table)
   * [Columns](#columns)
   * [Sample Data](#sample-data)
+  * [Design Decisions](#design-decisions)
 - [microbenchmark_results table](#microbenchmark_results-table)
   * [Columns](#columns-1)
   * [Sample Data](#sample-data-1)
+  * [Design Decisions](#design-decisions-1)
 - [artifact_stats_results table](#artifact_stats_results-table)
   * [Columns](#columns-2)
   * [Sample Data](#sample-data-2)
+  * [Design Decisions](#design-decisions-2)
 
 # oltpbench_results table
 
