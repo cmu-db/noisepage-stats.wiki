@@ -1,4 +1,11 @@
 This wiki page outlines all the different components that require credentials and how to gain access to them if needed.
+* [incrudibles-k8s.db.pdl.cmu.edu](https://github.com/cmu-db/noisepage-stats/wiki/Credentials#incrudibles-k8sdbpdlcmuedu)
+* [incrudibles-production.db.pdl.cmu.edu](https://github.com/cmu-db/noisepage-stats/wiki/Credentials#incrudibles-productiondbpdlcmuedu)
+* [Grafana](https://github.com/cmu-db/noisepage-stats/wiki/Credentials#grafana)
+* [Kubernetes Secrets](https://github.com/cmu-db/noisepage-stats/wiki/Credentials#kubernetes-secrets)
+* [Performance Cop Github App](https://github.com/cmu-db/noisepage-stats/wiki/Credentials#performance-cop-github-app)
+* [Performance Storage Service API](https://github.com/cmu-db/noisepage-stats/wiki/Credentials#performance-storage-service-api)
+* [TimescaleDB](https://github.com/cmu-db/noisepage-stats/wiki/Credentials#timescaledb)
 
 # incrudibles-k8s.db.pdl.cmu.edu
 ## Description
